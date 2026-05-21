@@ -1,0 +1,40 @@
+{
+  "name": "books-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper para books.toscrape.com — Desafio Técnico Trainee Crawler/RPA & IA",
+  "main": "dist/scraper/index.js",
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "start": "node dist/scraper/index.js",
+    "dev": "tsc && node dist/scraper/index.js",
+    "lint": "eslint '**/src/**/*.{ts,tsx}' --fix",
+    "test": "vitest run",
+    "test:watch": "vitest watch"
+  },
+  "type": "module",
+  "keywords": [
+    "scraper",
+    "crawler",
+    "books",
+    "toscrape"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "joi": "^18.2.1",
+    "pg": "^8.13.0",
+    "playwright": "^1.60.0"
+  },
+  "devDependencies": {
+    "@specter-labs/eslint-config": "^1.0.9",
+    "@types/node": "^22.1.0",
+    "@types/pg": "^8.11.0",
+    "@vitest/coverage-v8": "^2.1.9",
+    "eslint": "^9.25.1",
+    "tsc-alias": "^1.8.10",
+    "typescript": "^5.5.4",
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^2.1.4"
+  }
+}
